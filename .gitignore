@@ -1,8 +1,8 @@
 # Dependencies & build outputs
-node_modules/
-dist/
-dist-server/
-data/
+/node_modules/
+/dist/
+/dist-server/
+/data/
 *.tsbuildinfo
 *.db
 *.db-wal
