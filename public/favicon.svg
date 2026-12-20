@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#060C18"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#1E3156" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="qv-grad-a" x1="8" y1="18" x2="56" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="52%" stop-color="#E5ECF4"/>
+      <stop offset="100%" stop-color="#D4B87E"/>
+    </linearGradient>
+    <linearGradient id="qv-grad-b" x1="8" y1="46" x2="56" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B8FA8"/>
+      <stop offset="50%" stop-color="#C8D4E2"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Continuous rear loop -->
+  <path
+    d="M21 43C13.8 43 9 38.1 9 32C9 25.9 13.8 21 21 21C25.5 21 29 23.6 32 27.6C35 23.6 38.5 21 43 21C50.2 21 55 25.9 55 32C55 38.1 50.2 43 43 43C38.5 43 35 40.4 32 36.4"
+    stroke="url(#qv-grad-b)"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.78"
+  />
+  <!-- Knock-out underpass mask at crossing -->
+  <path d="M27.8 27.2L36.2 36.8" stroke="#060C18" stroke-width="9" stroke-linecap="round"/>
+  <!-- Foreground interlocking ribbon -->
+  <path
+    d="M21 21C25.5 21 29 24.4 32 32C35 39.6 38.5 43 43 43C50.2 43 55 38.1 55 32"
+    stroke="url(#qv-grad-a)"
+    stroke-width="4.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M9 32C9 38.1 13.8 43 21 43C25.5 43 29 39.6 32 32"
+    stroke="url(#qv-grad-a)"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    opacity="0.95"
+  />
+</svg>
